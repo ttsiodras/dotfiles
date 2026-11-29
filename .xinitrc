@@ -44,6 +44,12 @@ autocutsel -selection PRIMARY -fork &
 setxkbmap -option ctrl:nocaps us
 # setxkbmap us,gr -option ctrl:nocaps,grp:shifts_toggle
 
+# Machine-local overrides, kept out of the repo: extra layouts, a different mod
+# key, etc. Same idea as .Xresources.local for X resources. Sourced here, before
+# the xmodmap block below, because setxkbmap rebuilds the keymap and would
+# discard xmodmap changes made before it.
+[ -f "$HOME/.xinitrc.local" ] && . "$HOME/.xinitrc.local"
+
 # For i3, Alt is a horrendous choice if you are Greek.
 # So set mod3 to the Cmd key.
 # And to avoid xmodmap failing, remove Super_L from other mod...
