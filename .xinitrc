@@ -3,11 +3,10 @@
 # a minimal PATH). Harmless on Linux where it is already present.
 export PATH=/usr/bin:$PATH
 
-# X Fonts
+# X Fonts (Xft.dpi comes from ~/.Xresources.local, merged by ~/.xprofile)
 XFT_SETTINGS="
 Xft.antialias:  1
 Xft.autohint:   0
-Xft.dpi:        96
 Xft.hinting:    1
 Xft.hintstyle:  hintfull
 Xft.lcdfilter:  lcddefault
